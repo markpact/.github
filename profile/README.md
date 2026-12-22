@@ -15,7 +15,7 @@ Executable README and Markpact platform projects.
 | Projekt | Opis | Język |
 |---------|------|-------|
 | [logo](https://markpact.github.io/logo/) | Logo | HTML |
-| [markpact](https://markpact.github.io/markpact/) | Markpact | Python |
+| [markpact](https://markpact.github.io/markpact/) | Executable Markdown Runtime – run and manage entire projects directly from a single README.md file using specialized markpact code… | Python |
 | [markpact.com](https://markpact.github.io/markpact.com/) | Markpact.Com | PHP |
 | [marksync](https://markpact.github.io/marksync/) | Multi-agent collaborative editing and deployment of Markpact projects via CRDT delta sync | Python |
 | [pay-markpact-com](https://markpact.github.io/pay-markpact-com/) | Pay Markpact Com | PHP |
